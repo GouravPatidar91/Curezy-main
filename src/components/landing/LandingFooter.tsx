@@ -1,6 +1,9 @@
 import { Link } from "react-router-dom";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import GooglePreferredSourceBtn from "@/components/common/GooglePreferredSourceBtn";
+import saaslineupBadge from "@/assets/saaslineup-badge.svg.asset.json";
+import twelveToolsBadge from "@/assets/twelve-tools-badge.svg.asset.json";
+import shipOrSleepBadge from "@/assets/shiporsleep-badge.svg.asset.json";
 
 const cols = [
   {
@@ -142,6 +145,56 @@ export default function LandingFooter() {
               </ul>
             </div>
           ))}
+        </div>
+        <div className="mt-10 pt-7 border-t border-white/[0.06]">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-[10px] uppercase tracking-[0.18em] text-white/40">Third-party listings</p>
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:justify-end">
+              <a
+                href="https://saaslineup.com/product/curezy?ref=badge"
+                target="_blank"
+                rel="dofollow noopener"
+                aria-label="Featured on SaaSLineup"
+                className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
+              >
+                <img src={saaslineupBadge.url} alt="Featured on SaaSLineup" className="max-h-full max-w-full object-contain" loading="lazy" />
+              </a>
+              <a
+                href="https://twelve.tools"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Featured on Twelve Tools"
+                className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
+              >
+                <img src={twelveToolsBadge.url} alt="Featured on Twelve Tools" className="max-h-full max-w-full object-contain" loading="lazy" />
+              </a>
+              <a
+                href="https://saascubes.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-9 items-center gap-1.5 rounded border border-white/[0.12] px-3 py-2 text-xs text-white/70 transition-colors hover:border-white/30 hover:text-white"
+              >
+                Listed on SaaS Cubes <ArrowUpRight aria-hidden="true" className="h-3 w-3" />
+              </a>
+              <a
+                href="https://launchtory.com/projects/curezy-in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-9 items-center gap-1.5 rounded border border-white/[0.12] px-3 py-2 text-xs text-white/70 transition-colors hover:border-white/30 hover:text-white"
+              >
+                Curezy on Launchtory <ArrowUpRight aria-hidden="true" className="h-3 w-3" />
+              </a>
+              <a
+                href="https://shiporsleep.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Listed on ShipOrSleep"
+                className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
+              >
+                <img src={shipOrSleepBadge.url} alt="Listed on ShipOrSleep" className="max-h-full max-w-full object-contain" loading="lazy" />
+              </a>
+            </div>
+          </div>
         </div>
         <div className="mt-14 pt-6 border-t border-white/[0.06] flex flex-col md:flex-row items-center justify-between gap-3">
           <div className="text-xs text-white/40">© {new Date().getFullYear()} Curezy LLP. All rights reserved.</div>
