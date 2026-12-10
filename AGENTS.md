@@ -1,1 +1,2 @@
 Assets used by the Vercel-hosted custom domain must resolve from repository `public/` paths rather than Lovable's root-relative `__l5e` asset URLs, because Vercel does not proxy those routes.
+For crawler-visible content in this client-rendered Vite app, keep a useful static fallback in `index.html`'s root element because search crawlers may inspect the initial HTML before React runs.

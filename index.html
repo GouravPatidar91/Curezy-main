@@ -201,7 +201,29 @@
   </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Crawlable fallback; React replaces this with the full site after it loads. -->
+      <section class="container py-12" aria-label="Curezy third-party listings">
+        <p class="mb-5 text-xs uppercase tracking-widest text-muted-foreground">Third-party listings</p>
+        <nav class="flex flex-wrap items-center gap-3" aria-label="Third-party listings">
+          <a href="https://saaslineup.com/product/curezy?ref=badge" target="_blank" rel="dofollow noopener" aria-label="Featured on SaaSLineup">
+            <img src="/badges/saaslineup.svg" alt="Featured on SaaSLineup" width="132" height="34" />
+          </a>
+          <a href="https://twelve.tools" target="_blank" rel="noopener noreferrer" title="Featured on Twelve Tools">
+            <img src="/badges/twelve-tools.svg" alt="Featured on Twelve Tools" width="132" height="36" />
+          </a>
+          <a href="https://saascubes.com" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-9 items-center gap-1.5 rounded border border-border px-3 py-2 text-xs text-foreground">
+            Listed on SaaS Cubes
+          </a>
+          <a href="https://launchtory.com/projects/curezy-in" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-9 items-center gap-1.5 rounded border border-border px-3 py-2 text-xs text-foreground">
+            Curezy on Launchtory
+          </a>
+          <a href="https://shiporsleep.com/" target="_blank" rel="noopener noreferrer" aria-label="Listed on ShipOrSleep">
+            <img src="/badges/shiporsleep.svg" alt="Listed on ShipOrSleep" width="132" height="39" />
+          </a>
+        </nav>
+      </section>
+    </div>
     <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
     <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
     <script type="module" src="/src/main.tsx"></script>
