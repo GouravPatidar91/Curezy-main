@@ -1,9 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
 import GooglePreferredSourceBtn from "@/components/common/GooglePreferredSourceBtn";
-import saaslineupBadge from "@/assets/saaslineup-badge.svg.asset.json";
-import twelveToolsBadge from "@/assets/twelve-tools-badge.svg.asset.json";
-import shipOrSleepBadge from "@/assets/shiporsleep-badge.svg.asset.json";
 
 const cols = [
   {
@@ -157,7 +154,7 @@ export default function LandingFooter() {
                 aria-label="Featured on SaaSLineup"
                 className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
               >
-                <img src={saaslineupBadge.url} alt="Featured on SaaSLineup" className="max-h-full max-w-full object-contain" loading="lazy" />
+                <img src="/badges/saaslineup.svg" alt="Featured on SaaSLineup" className="max-h-full max-w-full object-contain" loading="lazy" />
               </a>
               <a
                 href="https://twelve.tools"
@@ -166,7 +163,7 @@ export default function LandingFooter() {
                 title="Featured on Twelve Tools"
                 className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
               >
-                <img src={twelveToolsBadge.url} alt="Featured on Twelve Tools" className="max-h-full max-w-full object-contain" loading="lazy" />
+                <img src="/badges/twelve-tools.svg" alt="Featured on Twelve Tools" className="max-h-full max-w-full object-contain" loading="lazy" />
               </a>
               <a
                 href="https://saascubes.com"
@@ -191,7 +188,7 @@ export default function LandingFooter() {
                 aria-label="Listed on ShipOrSleep"
                 className="inline-flex h-9 w-[132px] items-center justify-center opacity-80 transition-opacity hover:opacity-100"
               >
-                <img src={shipOrSleepBadge.url} alt="Listed on ShipOrSleep" className="max-h-full max-w-full object-contain" loading="lazy" />
+                <img src="/badges/shiporsleep.svg" alt="Listed on ShipOrSleep" className="max-h-full max-w-full object-contain" loading="lazy" />
               </a>
             </div>
           </div>

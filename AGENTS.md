@@ -1,0 +1,1 @@
+Assets used by the Vercel-hosted custom domain must resolve from repository `public/` paths rather than Lovable's root-relative `__l5e` asset URLs, because Vercel does not proxy those routes.
