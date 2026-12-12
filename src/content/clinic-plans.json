@@ -1,0 +1,105 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "badge": "FREE FOREVER",
+    "price": "₹0/month",
+    "minutes": "30 min/mo",
+    "doctors": "1 doctor",
+    "audience": "Experience AI voice reception at zero cost",
+    "features": [
+      "30 AI voice minutes/month",
+      "1 clinic location",
+      "Inbound patient call handling",
+      "Automated appointment booking",
+      "Basic clinic FAQ answering",
+      "Zero setup fee",
+      "No card required"
+    ]
+  },
+  {
+    "id": "starter",
+    "name": "Starter",
+    "badge": "MOST POPULAR",
+    "price": "₹999/month",
+    "minutes": "100 min/mo",
+    "doctors": "1 doctor",
+    "audience": "Ideal for solo practicing doctors",
+    "features": [
+      "100 AI voice minutes/month",
+      "Full WhatsApp AI Assistant",
+      "Appointment reminders & rescheduling",
+      "Basic patient follow-up automation",
+      "Call history & speech transcription",
+      "Standard email & chat support"
+    ]
+  },
+  {
+    "id": "growth",
+    "name": "Growth",
+    "badge": "FASTEST GROWING",
+    "price": "₹1,999/month",
+    "minutes": "250 min/mo",
+    "doctors": "1–2 doctors",
+    "audience": "For polyclinics & busy practices",
+    "features": [
+      "250 AI voice minutes/month",
+      "1–2 doctor schedules",
+      "Call recording & audio archives",
+      "AI call summaries & insights",
+      "Patient reactivation campaigns",
+      "Basic AI Health Twin profiles"
+    ]
+  },
+  {
+    "id": "ai-care",
+    "name": "AI Care",
+    "badge": "FLAGSHIP",
+    "price": "₹3,999/month",
+    "minutes": "500 min/mo",
+    "doctors": "2 doctors",
+    "audience": "Full AI healthcare operations suite",
+    "features": [
+      "500 AI voice minutes/month",
+      "Inbound + Outbound AI Receptionist",
+      "Longitudinal AI Health Twin context",
+      "Full conversational WhatsApp automation",
+      "Comprehensive provider analytics",
+      "Priority customer onboarding & SLA"
+    ]
+  },
+  {
+    "id": "pro",
+    "name": "Pro",
+    "badge": "MULTI-DOCTOR",
+    "price": "₹6,999/month",
+    "minutes": "1,500 min/mo",
+    "doctors": "Up to 5 doctors",
+    "audience": "Multi-doctor clinics & nursing centers",
+    "features": [
+      "1,500 AI voice minutes/month",
+      "Up to 5 doctor schedules supported",
+      "EMR / EHR API integrations & webhooks",
+      "Custom multi-clinic workflow rules",
+      "High-concurrency call handling",
+      "Dedicated account manager"
+    ]
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "badge": "CUSTOM SCALE",
+    "price": "Custom",
+    "minutes": "Custom minutes",
+    "doctors": "Unlimited",
+    "audience": "Hospitals & healthcare chains",
+    "features": [
+      "Custom AI voice persona & fine-tuning",
+      "Unlimited branches & provider seats",
+      "Dedicated telephony infrastructure",
+      "Bi-directional EHR/HIS system sync",
+      "HIPAA & DPDP Act compliance support",
+      "Custom 99.9% uptime SLA guarantee"
+    ]
+  }
+]

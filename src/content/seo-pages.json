@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "ai-health-automation-for-clinics",
+    "title": "AI Health Automation for Clinics in India | Curezy",
+    "description": "Curezy automates clinic follow-ups, reminders and patient check-ins with AI voice agents. AI Care OS for continuous healthcare. Start free.",
+    "h1": "AI health automation for clinics",
+    "hero": "Automate the care work that happens between visits — follow-ups, reminders and check-ins — so your team spends its time on patients in front of them, not chasing patients who left.",
+    "directAnswer": "Curezy is an AI Care OS for continuous healthcare that helps clinics in India automate between-visit care: AI voice follow-ups, reminders and patient check-ins after a visit, with responses brought back to the clinic team. It starts free (₹0/month, 30 AI voice minutes, 1 doctor), with paid plans from ₹999/month (Starter, 100 min/mo) up to Pro at ₹6,999/month and Enterprise Custom. Diagnosis and treatment decisions remain with clinicians.",
+    "sections": [
+      {
+        "heading": "The visit ends. The care work doesn't.",
+        "paragraphs": [
+          "Most clinics do not lose patients during the consultation. They lose them after it: the follow-up call nobody had time to make, the medicine reminder that was never sent, the review visit that was never booked. Front-desk staff are asked to do this chasing between registrations, billing and walk-ins, so it happens late, inconsistently, or not at all.",
+          "Generic automation tools were not built for this. A bulk SMS blast cannot ask how a patient is feeling, understand the answer, and flag the one patient who needs a doctor today. Curezy is built specifically for continuous care after the visit."
+        ]
+      },
+      {
+        "heading": "How Curezy works",
+        "steps": [
+          "Set the care plan. The clinic decides who gets followed up, when, and what to ask — after a consultation, a procedure, or a new prescription.",
+          "Curezy reaches out. AI voice agents call patients for follow-ups, reminders and check-ins on the schedule the clinic set. Supported languages: [TO CONFIRM].",
+          "Responses come back organised. Replies are summarised for the team, so staff see who is doing well, who has not responded, and who needs attention.",
+          "Clinicians decide. Anything clinical is escalated to the clinic team. Curezy coordinates; doctors diagnose and treat."
+        ]
+      },
+      {
+        "heading": "What clinics automate with Curezy",
+        "bullets": [
+          "Post-visit follow-ups: scheduled AI voice check-ins after consultations and procedures.",
+          "Reminders that get answered: medicine, review-visit and report-collection reminders by voice call, not just a text patients ignore.",
+          "No-response tracking: see exactly which patients were reached and which still need a human call.",
+          "Escalation to your team: concerning or unclear responses are flagged for staff instead of sitting in a call log.",
+          "Start without a big rollout: free plan with 30 AI voice minutes to test on one doctor, one department, or one condition."
+        ]
+      },
+      {
+        "heading": "Manual follow-up vs generic tools vs Curezy",
+        "comparison": {
+          "columns": ["Manual calls", "Bulk SMS / WhatsApp blast", "Curezy"],
+          "rows": [
+            { "label": "Who does the chasing", "values": ["Front-desk staff, when time allows", "Nobody — one-way message", "AI voice agent, on schedule"] },
+            { "label": "Can it ask & understand?", "values": ["Yes, if the call happens", "No", "Yes — asks, listens, summarises"] },
+            { "label": "Who needs attention today?", "values": ["Found by memory", "Not visible", "Flagged for the team"] },
+            { "label": "Consistency", "values": ["Depends on workload", "Consistent but shallow", "Consistent and conversational"] },
+            { "label": "Cost to start", "values": ["Staff hours", "Per-message fees", "Free — 30 minutes included"] }
+          ]
+        }
+      },
+      {
+        "heading": "Who this is for",
+        "bullets": [
+          "Single-doctor and multi-doctor clinics in India where follow-up depends on staff memory.",
+          "Specialty clinics (dental, skin, ortho, gynaec, paediatrics and similar) with review visits and treatment courses.",
+          "Clinic owners who want continuity of care without hiring a full-time follow-up team."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is AI health automation for clinics?", "a": "It is software that automates repeatable care-coordination work — follow-up calls, reminders and check-ins — while clinicians keep all diagnosis and treatment decisions. Curezy does this with AI voice agents and brings patient responses back to the clinic team." },
+      { "q": "How is Curezy different from appointment software?", "a": "Appointment tools fill slots before the visit. Curezy works after the visit: follow-ups, adherence reminders and check-ins that keep treatment on track between appointments." },
+      { "q": "Does Curezy replace my clinic staff?", "a": "No. It removes repetitive chasing so staff can handle registrations, in-clinic patients and the escalations Curezy flags for them." },
+      { "q": "Is Curezy suitable for a small clinic?", "a": "Yes. The free plan includes 30 AI voice minutes, so a small clinic can test follow-ups for one doctor before paying anything." },
+      { "q": "How much does Curezy cost?", "a": "Curezy has 6 tiers in INR: Free ₹0/month (30 min/mo, 1 doctor), Starter ₹999/month (100 min/mo, 1 doctor, Most Popular), Growth ₹1,999/month (250 min/mo, 1–2 doctors), AI Care ₹3,999/month (500 min/mo, 2 doctors, Flagship), Pro ₹6,999/month (1,500 min/mo, up to 5 doctors), and Enterprise Custom (custom minutes, unlimited, for hospitals & healthcare chains)." },
+      { "q": "Can patients still talk to a human?", "a": "Yes. Curezy is designed to escalate to your team; patients who need a person should always be able to reach the clinic directly." }
+    ]
+  },
+  {
+    "slug": "ai-clinical-management-software",
+    "title": "AI Clinical Management Software for Clinics | Curezy",
+    "description": "Manage post-visit follow-ups, reminders and escalations with AI voice agents. Curezy is the AI Care OS for continuous healthcare. Start free.",
+    "h1": "AI clinical management software for continuous care",
+    "hero": "Manage what happens after every consultation — follow-ups due, patients unreached, reviews pending — in one place, instead of registers, spreadsheets and memory.",
+    "directAnswer": "Curezy is AI clinical management software focused on continuous care: it manages post-visit follow-ups, reminders and patient check-ins for clinics in India using AI voice agents, and shows the team who responded, who did not, and who needs escalation. It complements your existing clinic systems and clinicians rather than replacing them. Plans start free (₹0/month, 30 min/mo, 1 doctor), with paid plans from ₹999/month (Starter) to ₹6,999/month (Pro), plus Enterprise Custom.",
+    "sections": [
+      {
+        "heading": "Clinical management breaks between visits",
+        "paragraphs": [
+          "Inside the consultation room, care is managed. Outside it, management often means a register, a spreadsheet, or one staff member's memory. Which patients were due a review this week? Who stopped medication? Who reported a problem and never got a call back? Most clinics cannot answer without manual digging.",
+          "Traditional clinic software manages appointments, billing and records. The continuous-care layer — everything that should happen between visits — is left unmanaged. That is the layer Curezy manages."
+        ]
+      },
+      {
+        "heading": "How Curezy works",
+        "steps": [
+          "Define follow-up rules. By doctor, department or treatment: who is contacted, after how many days, and with what questions.",
+          "AI voice agents do the outreach. Follow-up calls, reminders and check-ins run on schedule without adding front-desk workload.",
+          "One view for the team. Reached, responded, no-response and needs-attention patients are visible together, so the day starts with a clear list.",
+          "Escalate, don't guess. Clinical concerns go to clinicians. Curezy manages coordination, never diagnosis or treatment."
+        ]
+      },
+      {
+        "heading": "What you manage with Curezy",
+        "bullets": [
+          "Follow-up pipeline: every due follow-up tracked from scheduled to completed or escalated.",
+          "Patient response summaries: what patients said, organised for quick review by the team.",
+          "No-show and drop-off visibility: patients who miss reviews or stop responding surface early, while they can still be brought back.",
+          "Workload relief: repetitive calling is automated; staff time goes to patients who need a human.",
+          "Pilot-first rollout: start free on one department, measure completion honestly, then expand."
+        ]
+      },
+      {
+        "heading": "Records software vs Curezy's continuous-care layer",
+        "comparison": {
+          "columns": ["Appointment / billing software", "Spreadsheet & registers", "Curezy"],
+          "rows": [
+            { "label": "Manages appointments & billing", "values": ["Yes", "Manually", "Not its job — complements it"] },
+            { "label": "Manages between-visit follow-up", "values": ["Rarely", "If someone updates it", "Yes — core purpose"] },
+            { "label": "Contacts patients by voice", "values": ["No", "Staff phone calls", "AI voice agents"] },
+            { "label": "Shows who needs attention", "values": ["No", "Only if reviewed daily", "Flagged automatically"] },
+            { "label": "Scales with patient volume", "values": ["Yes", "No", "Yes — by voice minutes"] }
+          ]
+        }
+      },
+      {
+        "heading": "Who this is for",
+        "bullets": [
+          "Clinics that already have appointments/billing handled but lose patients between visits.",
+          "Multi-doctor clinics that need one follow-up view across doctors and departments.",
+          "Owners and administrators who want follow-up completion to be measurable, not assumed."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is AI clinical management software?", "a": "Software that helps clinics manage care processes with AI — in Curezy's case, the between-visit layer: follow-ups, reminders, check-ins and escalations, run by AI voice agents and reviewed by your team." },
+      { "q": "Does Curezy replace our EMR or clinic software?", "a": "No. Curezy is the continuous-care layer that sits alongside your existing systems. EMR / EHR API integrations & webhooks are included on Pro (₹6,999/month), and bi-directional EHR/HIS system sync is part of Enterprise Custom. Integration scope for your clinic: [TO CONFIRM]." },
+      { "q": "Who makes clinical decisions in Curezy?", "a": "Your clinicians. Curezy coordinates follow-up and flags responses; diagnosis and treatment decisions remain with doctors." },
+      { "q": "How do we start without disrupting the clinic?", "a": "Start free with 30 AI voice minutes on one doctor or department, review the response summaries with your team, and expand only if it earns its place." },
+      { "q": "How much does Curezy cost?", "a": "Curezy has 6 tiers in INR: Free ₹0/month (30 min/mo, 1 doctor), Starter ₹999/month (100 min/mo, 1 doctor, Most Popular), Growth ₹1,999/month (250 min/mo, 1–2 doctors), AI Care ₹3,999/month (500 min/mo, 2 doctors, Flagship), Pro ₹6,999/month (1,500 min/mo, up to 5 doctors), and Enterprise Custom (custom minutes, unlimited, for hospitals & healthcare chains)." },
+      { "q": "Is Curezy only for large hospitals?", "a": "No. Free and Starter (₹999/month) are for a single doctor, Growth (₹1,999/month) covers 1–2 doctors, AI Care (₹3,999/month) covers 2 doctors, Pro (₹6,999/month) supports up to 5 doctors, and Enterprise Custom is for hospitals & healthcare chains." }
+    ]
+  },
+  {
+    "slug": "ai-patient-follow-up-software",
+    "title": "AI Patient Follow-Up Software for Doctors in India | Curezy",
+    "description": "Automate post-visit patient follow-ups with AI voice calls. Curezy checks recovery, reminds patients and flags who needs attention. Start free.",
+    "h1": "AI patient follow-up software for doctors in India",
+    "hero": "Every patient followed up after every visit — automatically, by voice, with responses your team can act on. No patient quietly dropping out of treatment.",
+    "directAnswer": "Curezy is AI patient follow-up software for clinics and doctors in India: AI voice agents call patients after visits to check recovery, remind them about medication and review appointments, and report responses back to the clinic team, flagging anyone who needs attention. It starts free (₹0/month, 30 AI voice minutes, 1 doctor); paid plans start at ₹999/month (Starter, 100 min/mo), with Growth ₹1,999, AI Care ₹3,999, Pro ₹6,999 and Enterprise Custom. Clinicians keep all diagnosis and treatment decisions.",
+    "sections": [
+      {
+        "heading": "Follow-up is where treatment succeeds or quietly fails",
+        "paragraphs": [
+          "A prescription only works if the patient takes it. A procedure only succeeds if recovery is checked. A review date only matters if the patient returns. Yet in most clinics, follow-up depends on staff finding time to call — so the patients who most need a check-in are often the ones who never get one.",
+          "Patients rarely complain; they simply do not come back. Structured follow-up is how a clinic finds problems early, keeps treatment on track, and earns the trust that brings patients back."
+        ]
+      },
+      {
+        "heading": "How Curezy works",
+        "steps": [
+          "Schedule at discharge or checkout. Decide the follow-up timing and questions while the visit is fresh — day 2 check-in, day 7 review reminder, or your own pattern.",
+          "Curezy calls the patient. The AI voice agent checks how they are doing, asks the clinic's questions and reminds them about medication or review visits.",
+          "Your team sees the outcome. Responses are summarised; no-responses and concerning answers are flagged for a human call.",
+          "Close the loop. Book the review, adjust the plan, or reassure — with the doctor deciding anything clinical."
+        ]
+      },
+      {
+        "heading": "Follow-ups Curezy handles",
+        "bullets": [
+          "Post-consultation check-ins: “How are you feeling since your visit?” — asked consistently, every time.",
+          "Medication & adherence reminders: voice reminders patients can respond to, not texts they swipe away.",
+          "Review-visit recall: patients due back are reminded and non-responders are visible to staff.",
+          "Post-procedure recovery checks: structured questions set by your clinic, with escalation on worrying answers.",
+          "Complete follow-up record: who was called, who responded, and what they said — without staff maintaining a register."
+        ]
+      },
+      {
+        "heading": "No follow-up vs manual vs Curezy",
+        "comparison": {
+          "columns": ["No system", "Manual staff calls", "Curezy"],
+          "rows": [
+            { "label": "Coverage", "values": ["Whoever remembers", "As many as time allows", "Every scheduled patient"] },
+            { "label": "Timing", "values": ["Random", "Often late", "On the clinic's schedule"] },
+            { "label": "Problems found", "values": ["At next visit, if any", "If the call happens", "Flagged from responses"] },
+            { "label": "Staff time", "values": ["Zero — and zero benefit", "Hours of dialling", "Reviewing summaries"] },
+            { "label": "Patient experience", "values": ["Silence after visit", "Depends on the day", "Consistent, caring check-in"] }
+          ]
+        }
+      },
+      {
+        "heading": "Who this is for",
+        "bullets": [
+          "Doctors whose treatment plans depend on adherence and review visits.",
+          "Clinics running treatment courses — dental, skin, ortho, physio, gynae, chronic care and similar.",
+          "Any clinic that has ever said “we should call our patients, but there's no time.”"
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is AI patient follow-up software?", "a": "Software that automatically contacts patients after a visit to check on them and report back. Curezy uses AI voice calls, asks your clinic's questions, and flags patients who need your team's attention." },
+      { "q": "Will patients respond to an AI voice call?", "a": "Voice is the channel patients already use with clinics, and a call can ask and listen in a way a text cannot. Pilot it free on a small group and judge by your own response rates — Curezy does not claim numbers it has not measured with you." },
+      { "q": "What questions does Curezy ask?", "a": "The ones your clinic sets for that visit type — recovery, medication, symptoms to watch for, review booking. Clinical interpretation stays with your doctors." },
+      { "q": "What happens if a patient reports a problem?", "a": "The response is flagged for your team to act on. Curezy coordinates and escalates; it does not diagnose or advise treatment." },
+      { "q": "How much does it cost to start?", "a": "Nothing to start — Free is ₹0/month with 30 AI voice minutes, 1 doctor, zero setup fee and no card required. Curezy has 6 tiers in INR: Free ₹0/month (30 min/mo, 1 doctor), Starter ₹999/month (100 min/mo, 1 doctor, Most Popular), Growth ₹1,999/month (250 min/mo, 1–2 doctors), AI Care ₹3,999/month (500 min/mo, 2 doctors, Flagship), Pro ₹6,999/month (1,500 min/mo, up to 5 doctors), and Enterprise Custom (custom minutes, unlimited, for hospitals & healthcare chains)." },
+      { "q": "How quickly can we start?", "a": "Curezy is onboarding pilot clinics with guided setup. Contact contact@curezy.in to plan a pilot for one doctor or department first." }
+    ]
+  },
+  {
+    "slug": "ai-voice-agent-for-clinics",
+    "title": "AI Voice Agent for Clinics in India | Curezy",
+    "description": "Curezy's AI voice agent calls patients for follow-ups, reminders and check-ins, then reports responses to your team. Start free with 30 minutes.",
+    "h1": "AI voice agent for clinics",
+    "hero": "A voice agent that calls your patients for follow-ups, reminders and check-ins — and tells your team exactly what they said.",
+    "directAnswer": "Curezy provides an AI voice agent for clinics in India that makes follow-up, reminder and check-in calls to patients after visits, understands their responses, summarises them for the clinic team and flags anyone who needs human attention. It is part of Curezy, the AI Care OS for continuous healthcare. Pricing starts free (₹0/month, 30 AI voice minutes, 1 doctor), with paid plans from ₹999/month (Starter, 100 min/mo) to ₹6,999/month (Pro, 1,500 min/mo), plus Enterprise Custom.",
+    "sections": [
+      {
+        "heading": "Patients answer calls. They ignore blasts.",
+        "paragraphs": [
+          "Clinics already know the truth about patient communication: a text reminder is easy to ignore, an app notification easier. A phone call gets answered — especially by older patients and families managing care together. The problem is who makes hundreds of those calls, consistently, every week.",
+          "That is the job of an AI voice agent: make the routine calls at the right time, have a real two-way conversation, and hand your team the outcomes that need a human."
+        ]
+      },
+      {
+        "heading": "How Curezy works",
+        "steps": [
+          "Your clinic sets the script and schedule. Questions, timing and escalation rules are yours — Curezy's agent follows them.",
+          "The agent calls patients. Follow-ups, medication and review reminders, and recovery check-ins, in a natural voice conversation. Supported languages, calling hours and consent process: [TO CONFIRM].",
+          "Responses are summarised. Your team sees who is fine, who did not answer, and who needs a call back — without listening to every recording.",
+          "Humans handle what matters. Clinical concerns and unhappy patients go straight to your staff and doctors."
+        ]
+      },
+      {
+        "heading": "What the Curezy voice agent does",
+        "bullets": [
+          "Outbound follow-up calls: scheduled post-visit check-ins for every patient, not just the ones staff reach.",
+          "Two-way conversation: asks your questions, listens to answers, and captures what patients actually said.",
+          "Reminders with confirmation: medication, review visits and reports — with the patient's response recorded.",
+          "Escalation flags: concerning, unclear or no-response cases surfaced for your team.",
+          "Usage you control: plans are measured in AI voice minutes, starting with 30 free minutes to test call quality yourself."
+        ]
+      },
+      {
+        "heading": "Voice agent vs chatbot vs IVR",
+        "comparison": {
+          "columns": ["Text chatbot", "Old IVR (“press 1”)", "Curezy AI voice agent"],
+          "rows": [
+            { "label": "Channel patients use", "values": ["App / chat, often ignored", "Phone, but frustrating", "Phone conversation"] },
+            { "label": "Understands free-form answers", "values": ["Typed only", "No", "Yes — spoken answers"] },
+            { "label": "Good for older patients", "values": ["Often not", "Poor", "Yes — just answer the call"] },
+            { "label": "Reports back to team", "values": ["Chat transcripts", "Key-press logs", "Response summaries + flags"] },
+            { "label": "Built for", "values": ["Support queries", "Call routing", "Continuous patient care"] }
+          ]
+        }
+      },
+      {
+        "heading": "Who this is for",
+        "bullets": [
+          "Clinics whose patients are phone-first — including older patients and family caregivers.",
+          "High-volume clinics where staff calling cannot keep up with follow-up volume.",
+          "Doctors who want every patient checked on, without building a call centre."
+        ]
+      }
+    ],
+    "faqs": [
+      { "q": "What is an AI voice agent for clinics?", "a": "Software that makes and handles patient phone calls conversationally — follow-ups, reminders and check-ins — then reports outcomes to the clinic team. Curezy's agent is built specifically for continuous care after visits." },
+      { "q": "Is the voice agent replacing our receptionist?", "a": "No. It makes routine outbound follow-up calls so your reception and nursing staff can focus on in-clinic patients and escalations." },
+      { "q": "What does the agent say to patients?", "a": "What your clinic sets: the check-in questions, reminders and next steps for that visit type. It identifies itself honestly as calling on behalf of your clinic — confirm the exact introduction wording during pilot setup." },
+      { "q": "What if the patient asks a medical question?", "a": "Anything clinical is escalated to your team. The agent does not diagnose, prescribe or change treatment." },
+      { "q": "How is pricing calculated?", "a": "By AI voice minutes and doctor schedules. Curezy has 6 tiers in INR: Free ₹0/month (30 min/mo, 1 doctor), Starter ₹999/month (100 min/mo, 1 doctor, Most Popular), Growth ₹1,999/month (250 min/mo, 1–2 doctors), AI Care ₹3,999/month (500 min/mo, 2 doctors, Flagship), Pro ₹6,999/month (1,500 min/mo, up to 5 doctors), and Enterprise Custom (custom minutes, unlimited, for hospitals & healthcare chains)." },
+      { "q": "Can we test call quality before paying?", "a": "Yes — use the free 30 minutes on real follow-ups for one doctor or department and review the summaries with your team." }
+    ]
+  }
+]
